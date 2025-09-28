@@ -1,0 +1,7 @@
+# environement files
+.env
+env
+
+# python cache files
+
+__pycache__/
